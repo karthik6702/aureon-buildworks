@@ -313,13 +313,6 @@ GitHub
 
 https://github.com/karthik6702
 
-LinkedIn
-
-(Add your LinkedIn Profile)
-
-Email
-
-(Add your Email Address)
 
 ---
 
