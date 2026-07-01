@@ -8,7 +8,7 @@ The website showcases a modern construction company's services, projects, galler
 
 # Live Demo
 
-https://aureon-buildworks.vercel.app
+aureon-buildworks.vercel.app
 
 ---
 
